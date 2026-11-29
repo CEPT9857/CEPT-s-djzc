@@ -35,6 +35,15 @@
             "chars": [
             "\uE004"
             ]
+        },
+        {
+            "type": "bitmap",
+            "file": "djzc444:font/illustration/tutorial_gui3.png",
+            "height": 144,
+            "ascent": 144,
+            "chars": [
+            "\uE007"
+            ]
         }
     ]
 }
