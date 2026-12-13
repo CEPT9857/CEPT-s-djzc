@@ -1,0 +1,25 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:component",
+    "component": "minecraft:custom_name",
+    "cases": [
+      {
+        "when": {
+          "translate": "djzc.missile_ga",
+          "fallback": "地空导弹发射器",
+          "color": "dark_aqua",
+          "italic": false
+        },
+        "model": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/bamboo"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/bone"
+    }
+  }
+}

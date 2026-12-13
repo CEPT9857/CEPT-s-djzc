@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ffy03:ffy03"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ffy03:ffy03"
+      }
+    ]
+  }
+}
