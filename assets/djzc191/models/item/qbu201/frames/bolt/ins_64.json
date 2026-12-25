@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/bolt",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -175.014,
+        24.963,
+        179.897
+      ],
+      "translation": [
+        -17.907,
+        16.147,
+        -16.902
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        4.986,
+        -24.963,
+        0.103
+      ],
+      "translation": [
+        -26.541,
+        15.418,
+        -1.812
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

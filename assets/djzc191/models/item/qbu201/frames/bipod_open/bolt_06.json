@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/bipod_open",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -4.0,
+        92.0,
+        -5.0
+      ],
+      "translation": [
+        7.465,
+        6.859,
+        -14.241
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -1.5,
+        88.0,
+        -7.0
+      ],
+      "translation": [
+        3.05,
+        13.65,
+        -4.9
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -14.2,
+        13.9,
+        -4.4
+      ]
+    }
+  }
+}

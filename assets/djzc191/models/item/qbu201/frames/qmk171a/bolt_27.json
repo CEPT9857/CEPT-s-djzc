@@ -1,0 +1,51 @@
+{
+  "parent": "djzc191:item/qbu201/parts/qmk171a_mount",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        93.333,
+        -8.333
+      ],
+      "translation": [
+        7.077,
+        7.06,
+        -14.322
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        5.0,
+        86.667,
+        -11.667
+      ],
+      "translation": [
+        2.783,
+        13.4,
+        -5.4
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -14.2,
+        13.9,
+        -4.4
+      ]
+    }
+  }
+}

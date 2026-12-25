@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/stock_open",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -85.402,
+        31.221,
+        104.071
+      ],
+      "translation": [
+        -13.742,
+        19.945,
+        -6.264
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        94.598,
+        -31.221,
+        75.929
+      ],
+      "translation": [
+        -23.878,
+        7.147,
+        -6.333
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

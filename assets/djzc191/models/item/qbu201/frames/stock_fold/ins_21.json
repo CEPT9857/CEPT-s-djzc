@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/stock_fold",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -84.278,
+        29.307,
+        105.807
+      ],
+      "translation": [
+        -14.588,
+        19.983,
+        -5.109
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        95.722,
+        -29.307,
+        74.193
+      ],
+      "translation": [
+        -24.274,
+        6.947,
+        -5.465
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

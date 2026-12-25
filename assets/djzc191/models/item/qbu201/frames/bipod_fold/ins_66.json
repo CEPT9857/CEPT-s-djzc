@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/bipod_fold",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -173.887,
+        25.996,
+        179.512
+      ],
+      "translation": [
+        -17.627,
+        16.282,
+        -16.508
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        6.113,
+        -25.996,
+        0.488
+      ],
+      "translation": [
+        -26.515,
+        15.288,
+        -1.566
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

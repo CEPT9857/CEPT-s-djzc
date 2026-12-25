@@ -1,0 +1,68 @@
+{
+  "parent": "djzc191:item/qbu201/parts/safety_0",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0.0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        4.953,
+        19.1442,
+        -8.0957
+      ],
+      "scale": [
+        1.7391,
+        1.7391,
+        1.7391
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -22.873,
+        19.1442,
+        -8.0957
+      ],
+      "scale": [
+        1.7391,
+        1.7391,
+        1.7391
+      ]
+    }
+  }
+}

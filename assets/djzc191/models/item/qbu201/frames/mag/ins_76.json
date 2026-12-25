@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/mag",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -179.054,
+        71.0,
+        -179.855
+      ],
+      "translation": [
+        -2.588,
+        14.167,
+        -10.355
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0.946,
+        -71.0,
+        -0.145
+      ],
+      "translation": [
+        -19.388,
+        14.583,
+        -4.277
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

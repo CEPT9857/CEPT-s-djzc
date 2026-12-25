@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/body",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -86.893,
+        35.239,
+        103.51
+      ],
+      "translation": [
+        -12.488,
+        19.833,
+        -6.39
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        93.107,
+        -35.239,
+        76.49
+      ],
+      "translation": [
+        -23.539,
+        7.61,
+        -6.081
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,407 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "": -128,
+        "": -64,
+        "": -32,
+        "": -16,
+        "": -8,
+        "": -4,
+        "": -2,
+        "": -1,
+        "": 128,
+        "": 64,
+        "": 32,
+        "": 16,
+        "": 8,
+        "": 4,
+        "": 2,
+        "": 1
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0000.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0001.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0010.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0011.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0100.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0101.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0110.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_0111.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1000.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1001.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1010.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1011.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1100.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1101.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1110.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/gunsmith_1111.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "reference",
+      "id": "minecraft:default"
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_gunsmith.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_gunsmith_bare.png",
+      "height": 108,
+      "ascent": 7,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s0_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s1_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_000.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_010.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_100.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "djzc191:gui/qbu201_s2_110.png",
+      "ascent": 7,
+      "height": 108,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

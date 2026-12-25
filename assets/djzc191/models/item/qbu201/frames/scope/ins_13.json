@@ -1,0 +1,63 @@
+{
+  "parent": "djzc191:item/qbu201/parts/scope",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90.0,
+        0.0
+      ],
+      "translation": [
+        8.0,
+        9.25,
+        -12.65
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        -90.0,
+        0.0
+      ],
+      "translation": [
+        -7.0,
+        8.75,
+        -12.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -87.864,
+        38.011,
+        103.133
+      ],
+      "translation": [
+        -11.616,
+        19.716,
+        -6.469
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        92.136,
+        -38.011,
+        76.867
+      ],
+      "translation": [
+        -23.273,
+        7.934,
+        -5.927
+      ],
+      "scale": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    }
+  }
+}
