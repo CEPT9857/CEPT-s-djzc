@@ -804,5 +804,7 @@
 	"djzc.msg.score.actionbar.starter_d1": "Activator [D1] activated +%1$s",
 	"djzc.msg.score.actionbar.starter_d2": "Activator [D2] activated +%1$s",
 	"djzc.msg.score.actionbar.starter_d3": "Activator [D3] activated +%1$s",
-	"djzc.dialog.op.simulator_191": "191 Simulator"
+	"djzc.dialog.op.simulator_191": "191 Simulator",
+	"djzc.advancement.extremely_intelligent": "Sharp as Ice and Snow",
+	"djzc.advancement.extremely_intelligent.desc": "Make use of the cache of the class selection and teleport systems to prepare for the next battle"
 }

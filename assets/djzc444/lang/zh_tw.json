@@ -804,5 +804,7 @@
 	"djzc.msg.score.actionbar.starter_d1": "激活啟動器[D1]+%1$s",
 	"djzc.msg.score.actionbar.starter_d2": "激活啟動器[D2]+%1$s",
 	"djzc.msg.score.actionbar.starter_d3": "激活啟動器[D3]+%1$s",
-	"djzc.dialog.op.simulator_191": "191模擬器"
+	"djzc.dialog.op.simulator_191": "191模擬器",
+	"djzc.advancement.extremely_intelligent": "冰雪聰明",
+	"djzc.advancement.extremely_intelligent.desc": "利用冬戰兵種選擇系統和傳送系統的快取機制，為下一次戰鬥做好準備"
 }
